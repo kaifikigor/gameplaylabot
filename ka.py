@@ -1,0 +1,25 @@
+from aiogram.fsm.state import StatesGroup , State
+class QuestionState(StatesGroup):
+    waiting_question = State()
+    waiting_option1 = State()
+    waiting_option2 = State()
+    waiting_option3 = State()
+    waiting_option4 = State()
+    waiting_correct = State()
+class vopros(StatesGroup):
+    vopros1 = State()
+    vopros2 = State()
+    vopros3 = State()
+    vopros4 = State()
+    vopros5 = State()
+class promo(StatesGroup):
+    promo1 = State()
+    promo2 = State()
+    promo3 = State()
+    promo4 = State()
+    promo5 = State()
+    promo6 = State()
+    promo7 = State()
+    promo8 = State()
+    promo9 = State()
+    promo10 = State()
